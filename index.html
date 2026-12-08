@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakshi Arun Dalve | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <img src="images/profile.svg" alt="Profile picture of Sakshi Arun Dalve">
+    <h1>Sakshi Arun Dalve</h1>
+    <p>BCA Student | Aspiring Full-Stack Web Developer</p>
+    <a class="btn" href="#contact">Contact Me</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a third-year BCA student at Hirachand Nemchand College, Solapur.
+        I enjoy building web applications and I am looking for a fresher or
+        intern role as a <strong>full-stack web developer</strong>, where I can
+        learn from a team and contribute to real projects.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>PHP</li>
+        <li>MySQL</li>
+        <li>Java (Spring Boot)</li>
+        <li>C#</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/project1.svg" alt="Illustration of the CraftKit Co. online store">
+          <div>
+            <h3>CraftKit Co.</h3>
+            <p>A PHP and MySQL e-commerce website for craft kits and handmade products. (BCA final-year project)</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project2.svg" alt="Illustration of an expense tracker dashboard">
+          <div>
+            <h3>Expense Tracker API</h3>
+            <p>A Spring Boot REST API mini project for recording and managing daily expenses.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project3.svg" alt="Illustration of a console window running C# programs">
+          <div>
+            <h3>C# Practice Programs</h3>
+            <p>Console programs covering control flow, loops, arrays and matrices.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sakshi Arun Dalve. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
